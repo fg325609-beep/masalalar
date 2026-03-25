@@ -182,11 +182,57 @@
 
 
 
+// let A = +prompt ("a sonini kiriting");
+// let B = +prompt ("b sonini kiriting");
+ 
+// if (Math.floor((A % 2 !== 0) && (B % 2 !== 0))) {
+//     alert(true)
+// } else {
+//     alert(false)
+// }
+
+
+
+
+
+// ozimga qoyil ozimga⬇️
+
+// let A = +prompt ("a sonini kiriting");
+// let B = +prompt ("b sonini kiriting");
+// let C = +prompt (" c sonini kiriting");
+
+
+// if ((A % 2 !== 0) && (B % 2 !== 0) &&(C % 2 !== 0)) {
+//     alert(true)
+    
+// } else {
+//     alert(false)
+// }
+
+
+
+
+// let q =prompt(" son yoz ");
+
+// if ((q >= 10 ) && (q <= 99) && (q % 2 ===0)) {
+//     alert(true)
+    
+// } else {
+//     alert(false)
+    
+// }
+
+
+
+
 let A = +prompt ("a sonini kiriting");
 let B = +prompt ("b sonini kiriting");
- 
-if (Math.floor((A % 2 !== 0) && (B % 2 !== 0))) {
+let C = +prompt (" c sonini kiriting");
+
+if ((A+B === 0)|| (A + C === 0) || (B + C === 0)) {
     alert(true)
+    
 } else {
     alert(false)
+    
 }
