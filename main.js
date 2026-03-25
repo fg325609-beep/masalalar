@@ -142,6 +142,22 @@
 
 
 
-let a = prompt("a sonini kiriting");
+// let a = prompt("a sonini kiriting");
 
-a || 0 ? alert(true) : alert(false)
+// a || 0 ? alert(true) : alert(false)
+
+
+// let a = prompt("a sonini kiriting")
+// let b = prompt(" b sonini kiriting");
+
+// if ((a>= 0)|| (b<-2)) {
+//     alert(true)
+    
+// } else {
+//     alert(false)
+    
+// }
+
+
+
+git 
