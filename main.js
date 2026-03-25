@@ -160,4 +160,21 @@
 
 
 
-git 
+// let A = prompt ("a sonini kiriting");
+// let B = prompt ("b sonini kiriting");
+// let C = prompt (" c sonini kiriting");
+
+// if ((A <= 2) || (B >= 0) || (C<= -2)) {
+//     alert(true)
+    
+// } else {
+//     alert(false)
+    
+// }
+
+
+let A = +prompt ("a sonini kiriting");
+let B = +prompt ("b sonini kiriting");
+
+
+alert(A % 2 !== 0 && B % 2 !== 0);
