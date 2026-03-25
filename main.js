@@ -1,0 +1,127 @@
+// let a = +prompt("a sonini kiriting");
+// let b = +prompt("b sonini kiriting");
+
+// if (a > b) {
+//     alert("son manfiy");
+    
+// } else if (a <= b) {
+//     alert("son musbat");
+    
+// }
+// else{
+//     alert('son kirit')
+// }
+
+// console.log();
+
+
+// let a = prompt("a sonini kiriting");
+ 
+// a < 0 ? alert("son musbat") : alert("son manfiy");
+
+
+
+// let a = prompt("a sonini kiriting");
+// let b = prompt("b sonini kiriting");
+//  if (a > 2) {
+//     alert(true)
+//  }
+//  else if (b<=3) {
+//     alert("false")
+    
+//  }
+//  else if( a && b){
+//     alert("truu .folse")
+
+//  }
+//  else{
+//     ("bilmadim")
+//  }
+
+
+// let a = prompt("a sobnini kiriting");
+// let b = prompt("b sonini kiriting");
+// let c = prompt("c sonini kiriting");
+
+
+// if ( a<= b<= c){
+//     alert("true")
+
+// }
+// else if ( a>=b>=c){
+//     alert("folse")
+
+// }
+// else if (a &&b && c){
+//     alert("bilmadim")
+
+// }
+
+
+// let a =prompt("a sonini kiriting");
+// let b = prompt("b soninoi kiritig");
+
+// if (a ===b) {
+//     alert("juft");
+
+    
+// } 
+// else if (a || b){
+//     alert("son toq")
+    
+// }
+// else{
+//     alert("bilmadim")
+// }
+
+
+
+// let a =prompt("a sonini kiriting");
+// let b =prompt("b sonini kikriting");
+// let c = prompt("c sonini kiriting");
+
+// if (a =>b <= c) {
+//     alert("musbat")
+    
+// } else if ( a && b && c){
+//     alert("true");
+    
+// }
+// else if(c ||b ||a){
+//     alert("mucbat")
+// }
+// else{
+//     alert("bilmadim")
+// }
+
+//  let a =prompt("a sonini kiriting");
+// let b =prompt("b sonini kikriting");
+// let c = prompt("c sonini kiriting");
+
+// if ((a >0 || b>0 || c >0  ) && (a<0 || b<0 || c< 0) ) {
+//     alert("true");
+
+    
+// } else {
+//     alert("musbat");
+// }
+
+
+// let number = prompt ("son kiriting");
+// let a = Math.floor(number % 10);
+// let b = Math.floor(number / 10 ) % 10;
+// let c = Math.floor(number / 100);
+//  if (a !== b !== c){
+//     alert("true")
+    
+// }
+  
+//   else {
+//     (false)
+    
+//  }
+
+
+let a = prompt("a sonini kiriting");
+let b = 2;
+let c = 3;
