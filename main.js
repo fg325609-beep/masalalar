@@ -225,11 +225,25 @@
 
 
 
-let A = +prompt ("a sonini kiriting");
-let B = +prompt ("b sonini kiriting");
-let C = +prompt (" c sonini kiriting");
+// let A = +prompt ("a sonini kiriting");
+// let B = +prompt ("b sonini kiriting");
+// let C = +prompt (" c sonini kiriting");
 
-if ((A+B === 0)|| (A + C === 0) || (B + C === 0)) {
+// if ((A+B === 0)|| (A + C === 0) || (B + C === 0)) {
+//     alert(true)
+    
+// } else {
+//     alert(false)
+    
+// }
+
+
+let d = +prompt ("a sonini kiriting");
+
+let a = Math.floor(d / 100);
+let b = Math.floor(d % 100) / 10;
+let c =  d % 10;
+if (a<b && b<c) {
     alert(true)
     
 } else {
