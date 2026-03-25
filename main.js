@@ -173,8 +173,20 @@
 // }
 
 
+// let A = +prompt ("a sonini kiriting");
+// let B = +prompt ("b sonini kiriting");
+
+
+// alert(A % 2 !== 0 && B % 2 !== 0);
+
+
+
+
 let A = +prompt ("a sonini kiriting");
 let B = +prompt ("b sonini kiriting");
-
-
-alert(A % 2 !== 0 && B % 2 !== 0);
+ 
+if (Math.floor((A % 2 !== 0) && (B % 2 !== 0))) {
+    alert(true)
+} else {
+    alert(false)
+}
