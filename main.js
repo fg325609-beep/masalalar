@@ -238,16 +238,25 @@
 // }
 
 
-let d = +prompt ("a sonini kiriting");
+// let d = +prompt ("a sonini kiriting");
 
-let a = Math.floor(d / 100);
-let b = Math.floor(d % 100) / 10;
-let c =  d % 10;
-if (a<b && b<c) {
-    alert(true)
+// let a = Math.floor(d / 100);
+// let b = Math.floor(d % 100) / 10;
+// let c =  d % 10;
+// if (a<b && b<c) {
+//     alert(true)
     
-} else {
-    alert(false)
+// } else {
+//     alert(false)
     
-}
+// }
 
+
+
+let a = +prompt("son kiriting");
+
+a = Math.pow(3);
+a= Math.pow(6);
+a= Math.pow(6);
+a= Math.pow(15);
+console.log(Number(a));
