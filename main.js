@@ -253,10 +253,10 @@
 
 
 
-let a = +prompt("son kiriting");
+// let a = +prompt("son kiriting");
 
-a = Math.pow(3);
-a= Math.pow(6);
-a= Math.pow(6);
-a= Math.pow(15);
-console.log(Number(a));
+// a = Math.pow(3);
+// a= Math.pow(6);
+// a= Math.pow(6);
+// a= Math.pow(15);
+// console.log(Number(a));
